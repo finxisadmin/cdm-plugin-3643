@@ -1,0 +1,10 @@
+{
+  "id": "cdm-plugin-erc3643",
+  "name": "ERC-3643 T-REX Security Token",
+  "standard": "ERC-3643",
+  "version": "1.0.0",
+  "binding": "guice",
+  "installedAt": "2026-02-28T17:00:52.411Z",
+  "installedBy": "FINXIS CDM Workbench",
+  "network": "ethereum"
+}
